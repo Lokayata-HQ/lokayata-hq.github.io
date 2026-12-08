@@ -1,5 +1,5 @@
 ---
-title: Welcome to Quartz
+title: Lokayata HQ
 ---
 
 %%This is a blank Quartz installation.

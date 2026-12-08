@@ -1,3 +1,7 @@
+---
+title: Operating System
+---
+
 
 
 # **1. What is an Operating System (OS)?**
