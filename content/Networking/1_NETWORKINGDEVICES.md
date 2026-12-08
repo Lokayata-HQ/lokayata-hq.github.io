@@ -1,6 +1,10 @@
 ---
 title: Networking  Devices
 author: charvaka
+tags:
+  - networking
+  - devices
+  - nodes
 ---
 
 # WHAT IS NETWORKING ?
