@@ -9,18 +9,8 @@ aliases:
   - Ethernet and Network cabling
   - Physical layer cabling
 ---
----
-tags:
-  - networking
-  - ethernet
-  - cabling
-  - hardware
-aliases:
-  - Ethernet and Network Cabling
-  - Physical Layer Cabling
----
 
-# Connecting Devices in a Network (Cabling & Ethernet)
+
 
 ## Switch Ports & RJ45
 * **Interfaces (Ports):** On the front of a network switch, the physical connection slots are known as **interfaces**. For example, a 24-port switch provides 24 Ethernet interfaces.
