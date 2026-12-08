@@ -65,12 +65,14 @@ Network connection speeds are measured in **bits per second (bps)** rather than 
 ### 10BASE-T and 100BASE-T
 In `10BASE-T` and `100BASE-T`, two wire pairs are used: one pair transmits data (`Tx`) and the other receives data (`Rx`).
 
-#### Straight-Through Cable
+#### Straight-Through Cable 
+#cables #wired
 Used when connecting devices that transmit and receive on **opposite pins**:
 * **PC $\leftrightarrow$ Switch:** ![[pc_to_switch10_100.jpg|767]]
 * **Switch $\leftrightarrow$ Router:** ![[router_switch10_100.jpg|1079]]
 
 #### Crossover Cable
+#cables #wired 
 Used when connecting **like devices** (or devices that transmit on the **same pins**), such as:
 * Router $\leftrightarrow$ Router
 * Router $\leftrightarrow$ PC
@@ -89,6 +91,7 @@ Used when connecting **like devices** (or devices that transmit on the **same pi
 ---
 
 ## Fiber Optic Cabling
+#cables #wired 
 
 ![[opticfiber.png]]
 ![[fiberopticcable.png]]
