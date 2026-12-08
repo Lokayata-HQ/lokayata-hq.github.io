@@ -6,5 +6,4 @@ title: Lokayata HQ
 See the [documentation](https://quartz.jzhao.xyz) for how to get started.
 %%
 
-
-[[content/Linux/index|Linux]]
+[[Linux/index.md | Linux]]
